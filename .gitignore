@@ -1,0 +1,11 @@
+# Ignore data directory (CIFAR-10 downloaded automatically by code)
+data/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore pytest cache
+.pytest_cache/
